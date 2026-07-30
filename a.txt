@@ -1,0 +1,16 @@
+ >>>  Function:- A function is simply a block of code that performs a specific task instead of writing the same code again and again you write it once inside a function and call it whenever needed 
+
+>>>Layout : - A layout is  how elements are arranged on a webpage.
+					eg:- Header → Top
+                                * Sidebar → Left
+                                    * Main Content → Center
+                                        * Footer → Bottom
+
+>>>Flex layout:- Flex layout is axlso knows as Flebox .. it is a css layout system used to arrange, align, and distribute elements inside a container. It is 1 D. 
+
+>>>Grid Layout :-  It is a to dimensional layout system that arranges elements in both rows and columns. It is 2D.
+
+
+>>> Github:-It is a cloud based platform used to  store manage and share code suing Git.  It used git for version control.
+
+
